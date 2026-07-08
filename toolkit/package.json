@@ -1,0 +1,16 @@
+{
+  "name": "apple-search-ads-conquest-toolkit",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Dependency-free Node toolkit for the Apple Search Ads Campaign Management API (conquest workflow)",
+  "scripts": {
+    "asa": "node --env-file=.env toolkit/asa.js",
+    "discover-org": "node --env-file=.env toolkit/discover-org.js",
+    "create": "node --env-file=.env toolkit/create-conquest.js",
+    "audit": "node --env-file=.env toolkit/daily-audit.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

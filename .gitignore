@@ -1,0 +1,16 @@
+# Never commit credentials, keys, tokens, or generated data.
+.env
+.env.*
+!.env.example
+secrets/
+**/secrets/
+reports/
+node_modules/
+*.log
+
+# Local working files (per-app configs users create from templates)
+/campaign.json
+/keywords.json
+
+# macOS
+.DS_Store

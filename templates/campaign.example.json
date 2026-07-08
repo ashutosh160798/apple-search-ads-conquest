@@ -1,0 +1,12 @@
+{
+  "name": "Conquest Search US",
+  "adamId": 1234567890,
+  "countriesOrRegions": ["US"],
+  "currency": "USD",
+  "dailyBudget": "30",
+  "lifetimeBudget": "900",
+  "defaultBid": "2.00",
+  "adGroupName": "Default",
+  "keywordsFile": "keywords.example.json",
+  "startPaused": true
+}

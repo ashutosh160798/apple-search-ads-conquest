@@ -1,0 +1,10 @@
+[
+  { "text": "competitor one", "matchType": "EXACT", "bidAmount": { "amount": "2.00", "currency": "USD" } },
+  { "text": "competitorone", "matchType": "EXACT", "bidAmount": { "amount": "2.00", "currency": "USD" } },
+  { "text": "competitor one app", "matchType": "EXACT", "bidAmount": { "amount": "2.00", "currency": "USD" } },
+  { "text": "rival brand", "matchType": "EXACT", "bidAmount": { "amount": "2.00", "currency": "USD" } },
+  { "text": "rival brand app", "matchType": "EXACT", "bidAmount": { "amount": "2.00", "currency": "USD" } },
+  { "text": "myapp", "matchType": "EXACT", "bidAmount": { "amount": "1.50", "currency": "USD" } },
+  { "text": "my app", "matchType": "EXACT", "bidAmount": { "amount": "1.50", "currency": "USD" } },
+  { "text": "myapp ai", "matchType": "EXACT", "bidAmount": { "amount": "1.50", "currency": "USD" } }
+]
